@@ -1,14 +1,14 @@
-# 💸 SplitSmart - Cloud-Based Trip Expense Splitter
+#  SplitSmart - Cloud-Based Trip Expense Splitter
 
 SplitSmart is a full-stack web application that allows users to create trips and manage shared expenses among friends. The project is fully containerized and deployed using a modern cloud-native architecture.
 
-## 🌐 Live Application
+##  Live Application
 * **Frontend (UI):** [Paste your Render Static Site URL here]
 * **Backend (API):** [Paste your Render Web Service URL here]
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 The project is built using the **MERN** stack (excluding React) and is hosted on a distributed cloud infrastructure:
 
 * **Frontend:** HTML5, CSS3, and JavaScript (Vanilla), hosted as a **Static Site on Render**.
@@ -21,7 +21,7 @@ The project is built using the **MERN** stack (excluding React) and is hosted on
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 * **Language:** JavaScript (Node.js)
 * **Framework:** Express.js
 * **Database:** MongoDB Atlas
@@ -30,7 +30,7 @@ The project is built using the **MERN** stack (excluding React) and is hosted on
 
 ---
 
-## 🚀 Local Setup Instructions
+##  Local Setup Instructions
 
 1.  **Clone the Repo:**
     ```bash
@@ -48,12 +48,12 @@ The project is built using the **MERN** stack (excluding React) and is hosted on
 
 ---
 
-## 📝 Features & Functionality
+##  Features & Functionality
 * **Trip Management:** Create and track multiple trips.
 * **Expense Splitting:** Add expenses and assign them to specific participants.
 * **Real-time Data Sync:** All data is synced instantly to the cloud database.
 * **Scalable Backend:** Dockerized environment allows for easy scaling on cloud platforms.
 
-## 🎓 Academic Context
+##  Academic Context
 * **Course:** 5th Semester Cloud Computing (CC) Lab
 * **Deployment Goal:** Demonstrate cross-origin communication between a CDN-hosted frontend and a containerized cloud backend.
